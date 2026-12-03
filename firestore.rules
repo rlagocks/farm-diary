@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    // 콘솔에는 MY_EMAIL 자리에 본인 구글 이메일을 적는다 (이 파일에는 남기지 않는다)
+    match /users/{uid}/{doc=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid
+        && request.auth.token.email_verified == true && request.auth.token.email == 'MY_EMAIL';
+    }
+  }
+}

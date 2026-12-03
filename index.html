@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>농사일지</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#f1f5ee" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#141a15" media="(prefers-color-scheme:dark)">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="brand">농사일지</div>
+  <a href="#home" data-v="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>홈</a>
+  <a href="#cal" data-v="cal"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>달력</a>
+  <a href="#new" class="write" data-v="new"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>쓰기</a>
+  <a href="#find" data-v="find"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg>찾기</a>
+  <a href="#more" data-v="more"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>더보기</a>
+  <p id="sync" role="status"></p>
+</nav>
+<main id="main"></main>
+<div id="toast" role="status"></div>
+<dialog id="zoom"><img alt="사진 크게 보기"><button type="button">닫기</button></dialog>
+<input id="pick" type="file" accept="image/*" multiple hidden><input id="bkfile" type="file" accept=".json,application/json" hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>
